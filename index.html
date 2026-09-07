@@ -1,273 +1,391 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="so">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hana Cumar | Business Portfolio</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: Arial, Helvetica, sans-serif;
-    }
-
-    body {
-      background: url('https://images.unsplash.com/photo-1595152772835-219674b2a8a6') no-repeat center center fixed;
-      background-size: cover;
-      color: #333;
-      line-height: 1.6;
-    }
-
-    header {
-      background: rgba(255, 192, 203, 0.7);
-      color: #333;
-      padding: 60px 20px;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 2.5rem;
-      margin-bottom: 10px;
-    }
-
-    header p {
-      font-size: 1.1rem;
-      opacity: 0.9;
-    }
-
-    nav {
-      background: rgba(255, 192, 203, 0.8);
-      padding: 15px 20px;
-      display: flex;
-      justify-content: center;
-      gap: 20px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    nav a {
-      text-decoration: none;
-      color: #fff;
-      font-weight: bold;
-    }
-
-    section {
-      background: rgba(255, 255, 255, 0.9);
-      border-radius: 12px;
-      padding: 60px 20px;
-      max-width: 1000px;
-      margin: 40px auto;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    }
-
-    section h2 {
-      text-align: center;
-      margin-bottom: 30px;
-      color: #ffc0cb;
-    }
-
-    .about {
-      display: grid;
-      grid-template-columns: 1fr 2fr;
-      gap: 30px;
-      align-items: center;
-    }
-
-    .about img {
-      width: 100%;
-      border-radius: 10px;
-    }
-
-    .services, .portfolio {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: rgba(255, 192, 203, 0.2);
-      padding: 25px;
-      border-radius: 10px;
-      text-align: center;
-    }
-
-    .card h3 {
-      margin-bottom: 10px;
-      color: #ffc0cb;
-    }
-
-    .portfolio img {
-      width: 100%;
-      border-radius: 10px;
-    }
-
-    .contact {
-      background: rgba(255, 192, 203, 0.2);
-      padding: 40px;
-      border-radius: 10px;
-      max-width: 600px;
-      margin: auto;
-      text-align: center;
-    }
-
-    footer {
-      background: rgba(255, 192, 203, 0.8);
-      color: #fff;
-      text-align: center;
-      padding: 20px;
-      margin-top: 40px;
-    }
-
-    @media (max-width: 768px) {
-      .about {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noradin Secondary School</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
-  <header>
-    <h1>Hana Cumar</h1>
-    <p>Business Woman | Entrepreneur | Consultant</p>
-  </header>
-
-  <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#services">Services</a>
-    <a href="#achievements">Achievements</a>
-    <a href="#portfolio">Portfolio</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
-  <section id="about">
-    <h2>About Me</h2>
-    <div class="about">
-      <img src="c:\Users\Admin\Music\download.jpeg" alt="Business Woman Photo">
-      <div>
-        <p>
-          I am a dedicated and ambitious business woman with a strong passion for building 
-          successful enterprises and helping others grow professionally. Over the years, 
-          I have worked with individuals, startups, and established organizations to turn 
-          ideas into profitable and sustainable businesses.
-        </p>
-        <p>
-          My journey in business started with a clear vision: to create value, inspire 
-          confidence, and lead with integrity. I believe that business is not just about 
-          profit, but about impact, innovation, and long-term relationships.
-        </p>
-        <p>
-          As a business woman, I understand the challenges of leadership, competition, and 
-          decision-making in fast-changing markets. This experience allows me to provide 
-          practical solutions, clear planning, and strong execution for every client I work with.
-        </p>
-
-      </div>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="contact-info">
+                <span><i class="fas fa-phone"></i> +252 63 4567890</span>
+                <span><i class="fas fa-envelope"></i> info@noradinschools.com</span>
+                <span><i class="fas fa-map-marker-alt"></i> Hargeisa, Somaliland</span>
+            </div>
+            <div class="top-right">
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+                <button id="theme-toggle" class="theme-btn"><i class="fas fa-moon"></i> Dark Mode</button>
+            </div>
+        </div>
     </div>
-  </section>
 
-  <section id="skills">
-    <h2>My Skills</h2>
-    <div class="services">
-      <div class="card">
-        <h3>Leadership & Management</h3>
-        <p>Strong leadership skills with the ability to guide teams, make strategic decisions, and deliver results under pressure.</p>
-      </div>
-      <div class="card">
-        <h3>Business Development</h3>
-        <p>Identifying opportunities, building partnerships, and creating growth strategies for sustainable success.</p>
-      </div>
-      <div class="card">
-        <h3>Strategic Planning</h3>
-        <p>Developing clear business plans, setting achievable goals, and aligning actions with long-term vision.</p>
-      </div>
-      <div class="card">
-        <h3>Communication & Negotiation</h3>
-        <p>Excellent communication skills with experience in negotiation, client relations, and stakeholder engagement.</p>
-      </div>
-      <div class="card">
-        <h3>Brand & Marketing Strategy</h3>
-        <p>Building strong brand identities and marketing strategies that increase visibility and trust.</p>
-      </div>
-      <div class="card">
-        <h3>Problem Solving</h3>
-        <p>Analyzing challenges and delivering practical, innovative solutions for business improvement.</p>
-      </div>
+    <!-- Main Header / Navigation -->
+    <header class="main-header">
+        <div class="container navbar">
+            <a href="#" class="logo">
+                <img src="https://via.placeholder.com/60x60/004d25/ffffff?text=NSS" alt="Noradin Logo">
+                <div class="logo-text">
+                    <h1>NORADIN</h1>
+                    <h2>SECONDARY SCHOOL</h2>
+                    <p>Knowledge • Discipline • Success</p>
+                </div>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Academics</a></li>
+                    <li><a href="#">Teachers</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">News & Events</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <a href="#"><i class="fas fa-cog"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section / Slider -->
+    <section class="hero-slider">
+        <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1200');">
+            <div class="container slide-content">
+                <p class="welcome-text">Welcome to</p>
+                <h1>NORADIN<br>SECONDARY SCHOOL</h1>
+                <p class="sub-text">Building bright futures through quality education, discipline and strong values.</p>
+                <a href="#" class="btn btn-primary">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+    </section>
+
+    <!-- Quick Stats Bar -->
+    <section class="stats-bar">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <i class="fas fa-user-graduate"></i>
+                <div>
+                    <h3>1,200+</h3>
+                    <p>Students</p>
+                </div>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <div>
+                    <h3>80+</h3>
+                    <p>Teachers</p>
+                </div>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-award"></i>
+                <div>
+                    <h3>12+</h3>
+                    <p>Years of Excellence</p>
+                </div>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-trophy"></i>
+                <div>
+                    <h3>95%</h3>
+                    <p>Success Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section container">
+        <div class="about-left">
+            <h2>About Noradin Secondary School</h2>
+            <p>Noradin Secondary School is a leading educational institution in Hargeisa, Somaliland, committed to providing high-quality education and nurturing future leaders. We focus on academic excellence, character building, and lifelong learning.</p>
+            
+            <div class="pillars">
+                <div class="pillar">
+                    <i class="fas fa-eye"></i>
+                    <div>
+                        <h4>Our Vision</h4>
+                        <p>A generation of educated, responsible and successful leaders.</p>
+                    </div>
+                </div>
+                <div class="pillar">
+                    <i class="fas fa-bullseye"></i>
+                    <div>
+                        <h4>Our Mission</h4>
+                        <p>To provide quality education and develop the full potential of every student.</p>
+                    </div>
+                </div>
+                <div class="pillar">
+                    <i class="fas fa-shield-alt"></i>
+                    <div>
+                        <h4>Our Goals</h4>
+                        <p>Excellence in academics, values and community service.</p>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn btn-secondary">Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="about-right">
+            <div class="img-frame">
+                <img src="https://images.unsplash.com/photo-1541829070764-84a7d30dd3f3?q=80&w=600" alt="Noradin Building">
+                <div class="tagline-badge">Education Today, Success Tomorrow</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Programs / Subjects -->
+    <section class="programs-section">
+        <div class="container">
+            <h2 class="section-title">Our Secondary School Subjects</h2>
+            <p class="section-desc">We offer a comprehensive secondary education curriculum designed for academic excellence.</p>
+            
+            <div class="programs-grid">
+                <div class="program-card">
+                    <i class="fas fa-atom"></i>
+                    <h3>Physics</h3>
+                    <p>Mechanics, Electricity, Magnetism & Waves</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-vial"></i>
+                    <h3>Chemistry</h3>
+                    <p>Organic, Inorganic & Physical Chemistry</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-dna"></i>
+                    <h3>Biology</h3>
+                    <p>Cell Biology, Human Anatomy & Genetics</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-calculator"></i>
+                    <h3>Mathematics</h3>
+                    <p>Algebra, Geometry, Calculus & Statistics</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-book"></i>
+                    <h3>English Language</h3>
+                    <p>Grammar, Literature & Essay Writing</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-quran"></i>
+                    <h3>Islamic </h3>
+                    <p>Tafseer, Hadith, Fiqh & Islamic History</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-language"></i>
+                    <h3>Arabic</h3>
+                    <p>Nahwu, Sarf, Balagha & Reading</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-feather-alt"></i>
+                    <h3>Somali Language</h3>
+                    <p>Literature, Grammar & Cultural History</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-globe-africa"></i>
+                    <h3>Geography</h3>
+                    <p>Physical, Human & Economic Geography</p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Teachers & News Split Section -->
+    <section class="teachers-news container">
+        <div class="left-col">
+            <h2>Our Dedicated Teachers</h2>
+            <p>Meet our experienced and passionate teachers who are committed to your success.</p>
+            <div class="teachers-grid">
+                <div class="teacher-card">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=200" alt="Mr. Abdi Mohamed">" 
+                    <h4>Mr. Ayaanle</h4>
+                    <p>Mathematics</p>
+                </div>
+                <div class="teacher-card">
+                    <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=200"
+                    <h4>Mr. Osmaan</h4>
+                    <p>English</p>
+                </div>
+                <div class="teacher-card">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200" alt="Mr. Abdirahman">
+                    <h4>Mr. Abdirahman Ali</h4>
+                    <p>Physics</p>
+                </div>
+                <div class="teacher-card">
+                    <img src="https://images.unsplash.com/photo-1580894732413-a70d108093ce?q=80&w=200" alt="Ms. Sahra">
+                    <h4>Ms. Sahra Ibrahim</h4>
+                    <p>Biology</p>
+                </div>
+            </div>
+            <a href="#" class="btn btn-secondary">View All Teachers <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="right-col">
+            <h2>Latest News & Events</h2>
+            <p>Stay updated with our latest activities and announcements.</p>
+            <div class="events-list">
+                <div class="event-item">
+                    <div class="event-date">
+                        <span>15</span>
+                        <small>Apr</small>
+                    </div>
+                    <div class="event-details">
+                        <h4>Mid-Term Examination</h4>
+                        <p>Exams are scheduled from April 15 – 25, 2026.</p>
+                    </div>
+                </div>
+                <div class="event-item">
+                    <div class="event-date">
+                        <span>10</span>
+                        <small>Apr</small>
+                    </div>
+                    <div class="event-details">
+                        <h4>Sports Day</h4>
+                        <p>Our annual sports day was a great success!</p>
+                    </div>
+                </div>
+                <div class="event-item">
+                    <div class="event-date">
+                        <span>05</span>
+                        <small>Apr</small>
+                    </div>
+                    <div class="event-details">
+                        <h4>New School Bus</h4>
+                        <p>We are proud to announce the addition of a new bus for our students.</p>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn btn-secondary">View All News <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Testimonials Banner -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2>What Our Students & Parents Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"Noradin Secondary School has given my child the best education and values. We are very happy with the progress."</p>
+                    <div class="user-info">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=100" alt="Amina">
+                        <div>
+                            <h5>Amina Yusuf</h5>
+                            <small>Parent</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"The teachers are very supportive and the learning environment is excellent."</p>
+                    <div class="user-info">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=100" alt="Abdiqani">
+                        <div>
+                            <h5>Abdiqani Ahmed</h5>
+                            <small>Student</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Noradin is not just a school, it's a family. I am proud to be part of it."</p>
+                    <div class="user-info">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=100" alt="Fatima">
+                        <div>
+                            <h5>Fatima Ali</h5>
+                            <small>Student</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="cta-bar">
+        <div class="container cta-content">
+            <div class="cta-text">
+                <i class="fas fa-graduation-cap"></i>
+                <div>
+                    <h3>Join Noradin Secondary School</h3>
+                    <p>Give your child the best start for a brighter future.</p>
+                </div>
+            </div>
+            <a href="#" class="btn btn-primary">Apply Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section container">
+        <div class="contact-details">
+            <h2>Get In Touch</h2>
+            <p><i class="fas fa-phone"></i> +252 63 4567890</p>
+            <p><i class="fas fa-envelope"></i> info@noradinschools.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> Hargeisa, Somaliland</p>
+            <p><i class="fas fa-clock"></i> Sun - Thu: 7:30 AM - 2:30 PM</p>
+        </div>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="text" placeholder="Subject">
+            <textarea placeholder="Message" rows="4" required></textarea>
+            <button type="submit" class="btn btn-secondary">Send Message <i class="fas fa-paper-plane"></i></button>
+        </form>
+        <div class="map-box">
+            <iframe src="https://maps.google.com/maps?q=Hargeisa&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="https://via.placeholder.com/50x50/ffffff/004d25?text=NSS" alt="Noradin Logo">
+                <span>NORADIN SECONDARY SCHOOL</span>
+            </div>
+            <ul class="footer-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Academics</a></li>
+                <li><a href="#">Teachers</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">News</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Noradin Secondary School. All rights reserved.</p>
+        </div>
+    </footer>
+    <!-- Hero Section / Slider -->
+<section class="hero-slider">
+    <!-- Halkan ka badal URL-ka oo geli link-ga sawirka aad Facebook ka soo minguurisay -->
+    <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1200');">
+        <div class="container slide-content">
+            <p class="welcome-text">Welcome to</p>
+            <h1>NORADIN<br>SECONDARY SCHOOL</h1>
+            <p class="sub-text">Building bright futures through quality education, discipline and strong values.</p>
+            <a href="#" class="btn btn-primary">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
     </div>
-  </section>
+    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+</section>
 
-  <section id="services">
-    <h2>Services</h2>
-    <div class="services">
-      <div class="card">
-        <h3>Business Consulting</h3>
-        <p>Helping businesses plan, grow, and scale effectively.</p>
-      </div>
-      <div class="card">
-        <h3>Brand Strategy</h3>
-        <p>Building strong brands that attract customers and investors.</p>
-      </div>
-      <div class="card">
-        <h3>Project Management</h3>
-        <p>Managing projects from idea to successful completion.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="achievements">
-    <h2>Social & Professional Achievements</h2>
-    <div class="services">
-      <div class="card">
-        <h3>Women Empowerment Advocate</h3>
-        <p>Actively supporting and mentoring women in business and entrepreneurship through guidance and inspiration.</p>
-      </div>
-      <div class="card">
-        <h3>Community Engagement</h3>
-        <p>Participated in social and business initiatives aimed at economic development and community growth.</p>
-      </div>
-      <div class="card">
-        <h3>Successful Projects</h3>
-        <p>Contributed to multiple business projects that improved efficiency, branding, and revenue growth.</p>
-      </div>
-      <div class="card">
-        <h3>Professional Reputation</h3>
-        <p>Recognized for professionalism, reliability, and strong ethical values in business environments.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="portfolio">
-    <h2>Portfolio</h2>
-    <div class="portfolio">
-      <img src="c:\Users\Admin\Music\How Microdosing LSD Can Enhance Focus for Those with ADHD.jpeg" alt="Project 1">
-      <img src="c:\Users\Admin\Music\Elegant Businesswoman Reviewing Documents in a Modern Office.jpeg" alt="Project 2">
-      <img src="c:\Users\Admin\Music\download (1).jpeg" alt="Project 3">
-    </div>
-  </section>
-
-
-  <section id="contact">
-    <h2>Contact Me</h2>
-    <div class="contact">
-      <p>Email: hana@example.com</p>
-      <p>Phone: +252 61 0000000</p>
-      <p>LinkedIn: linkedin.com/in/hanacumar</p>
-      <p>Instagram: instagram.com/hanacumar</p>
-      <p>Facebook: facebook.com/hanacumar</p>
-      <p>Twitter (X): x.com/hanacumar</p>
-    </div>
-  </section>
-
-  <footer>
-    <p>&copy; 2025 Hana Cumar. All Rights Reserved.</p>
-  </footer>
-
+    <script src="script.js"></script>
 </body>
 </html>
-
-
-
